@@ -1,0 +1,47 @@
+urn: urn:ua-cyber-tool:risk:library:nd-tzi-index
+locale: uk
+ref_id: nd-tzi-index
+name: Нормативні документи системи технічного захисту інформації (НД ТЗІ)
+short_name: "НД ТЗІ (перелік)"
+provider: Державна служба спеціального зв'язку та захисту інформації України
+packager: ua-cyber-tool
+source_url: https://cip.gov.ua/ua/regulations
+license_note: >-
+  Цей документ — лише покажчик відомих НД ТЗІ з ідентифікаторами та
+  орієнтовними назвами. Повний текст кожного документа потребує звірки з
+  офіційним джерелом (cip.gov.ua) перед наповненням.
+objects:
+  framework:
+    urn: urn:ua-cyber-tool:risk:framework:nd-tzi-index
+    ref_id: nd-tzi-index
+    name: Нормативні документи системи технічного захисту інформації (НД ТЗІ)
+    requirement_nodes:
+      - urn: urn:ua-cyber-tool:risk:req_node:nd-tzi-index:1-1-002-99
+        assessable: false
+        depth: 1
+        ref_id: "1-1-002-99"
+        name: "НД ТЗІ 1.1-002-99"
+        content_status: todo
+        description: >-
+          Загальні положення щодо захисту інформації в комп'ютерних
+          системах від несанкціонованого доступу.
+
+      - urn: urn:ua-cyber-tool:risk:req_node:nd-tzi-index:2-5-004-99
+        assessable: false
+        depth: 1
+        ref_id: "2-5-004-99"
+        name: "НД ТЗІ 2.5-004-99"
+        content_status: todo
+        description: >-
+          Критерії оцінки захищеності інформації в комп'ютерних системах
+          від несанкціонованого доступу.
+
+      - urn: urn:ua-cyber-tool:risk:req_node:nd-tzi-index:3-7-003-05
+        assessable: false
+        depth: 1
+        ref_id: "3-7-003-05"
+        name: "НД ТЗІ 3.7-003-05"
+        content_status: todo
+        description: >-
+          Порядок проведення робіт із створення комплексної системи
+          захисту інформації в інформаційно-телекомунікаційній системі.

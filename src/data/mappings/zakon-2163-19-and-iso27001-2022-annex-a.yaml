@@ -1,0 +1,37 @@
+urn: urn:ua-cyber-tool:risk:library:mapping-zakon-2163-19-and-iso27001-2022-annex-a
+locale: uk
+ref_id: mapping-zakon-2163-19-and-iso27001-2022-annex-a
+name: >-
+  Закон "Про кібербезпеку" (2163-VIII) <-> ISO/IEC 27001:2022 (Annex A)
+description: >-
+  Орієнтовний мапінг між статтями закону про кібербезпеку та заходами
+  безпеки Annex A стандарту ISO/IEC 27001:2022. Первинна версія, потребує
+  доопрацювання фахівцем із відповідності.
+packager: ua-cyber-tool
+dependencies:
+  - urn:ua-cyber-tool:risk:library:zakon-2163-19
+  - urn:ua-cyber-tool:risk:library:iso27001-2022-annex-a
+objects:
+  requirement_mapping_sets:
+    - urn: urn:ua-cyber-tool:risk:req_mapping_set:mapping-zakon-2163-19-and-iso27001-2022-annex-a
+      ref_id: mapping-zakon-2163-19-and-iso27001-2022-annex-a
+      name: >-
+        Закон "Про кібербезпеку" (2163-VIII) <-> ISO/IEC 27001:2022 (Annex A)
+      source_framework_urn: urn:ua-cyber-tool:risk:framework:zakon-2163-19
+      target_framework_urn: urn:ua-cyber-tool:risk:framework:iso27001-2022-annex-a
+      requirement_mappings:
+        - source_requirement_urn: urn:ua-cyber-tool:risk:req_node:zakon-2163-19:st-9
+          target_requirement_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.24
+          relationship: intersect
+          rationale: >-
+            Стаття 9 регламентує національну систему реагування на
+            кіберінциденти, що перетинається з плануванням реагування на
+            інциденти інформаційної безпеки.
+
+        - source_requirement_urn: urn:ua-cyber-tool:risk:req_node:zakon-2163-19:st-6
+          target_requirement_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.30
+          relationship: intersect
+          rationale: >-
+            Оцінювання стану кіберзахисту критичної інфраструктури
+            перетинається з готовністю ІКТ до забезпечення безперервності
+            діяльності.

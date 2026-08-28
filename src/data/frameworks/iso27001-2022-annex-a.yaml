@@ -1,0 +1,133 @@
+urn: urn:ua-cyber-tool:risk:library:iso27001-2022-annex-a
+locale: en
+ref_id: iso27001-2022-annex-a
+name: "ISO/IEC 27001:2022 — Annex A controls"
+short_name: "ISO/IEC 27001:2022 (Annex A)"
+doc_number: "27001:2022"
+description: >-
+  Information security, cybersecurity and privacy protection. Information
+  security management systems. Requirements (Annex A: заходи безпеки).
+copyright: © ISO/IEC
+version: 1
+publication_date: 2022-10-25
+provider: ISO/IEC
+packager: ua-cyber-tool
+source_url: https://www.iso.org/standard/27001
+license_note: >-
+  Текст стандарту захищено авторським правом ISO/IEC і не може
+  відтворюватися без ліцензії. Тут наведено ЛИШЕ ідентифікатори та назви
+  тем/окремих заходів (Annex A) для цілей перехресного мапінгу. Повний
+  текст — придбати офіційно через ISO або ДП «УкрНДНЦ».
+objects:
+  framework:
+    urn: urn:ua-cyber-tool:risk:framework:iso27001-2022-annex-a
+    ref_id: iso27001-2022-annex-a
+    name: "ISO/IEC 27001:2022 — Annex A controls"
+    requirement_nodes:
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5
+        assessable: false
+        depth: 1
+        ref_id: a5
+        name: "A.5 Organizational controls"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.1
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5
+        ref_id: a5.1
+        name: "A.5.1 Policies for information security"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.7
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5
+        ref_id: a5.7
+        name: "A.5.7 Threat intelligence"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.23
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5
+        ref_id: a5.23
+        name: "A.5.23 Information security for use of cloud services"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.24
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5
+        ref_id: a5.24
+        name: "A.5.24 Information security incident management planning and preparation"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5.30
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a5
+        ref_id: a5.30
+        name: "A.5.30 ICT readiness for business continuity"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a6
+        assessable: false
+        depth: 1
+        ref_id: a6
+        name: "A.6 People controls"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a6.3
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a6
+        ref_id: a6.3
+        name: "A.6.3 Information security awareness, education and training"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a7
+        assessable: false
+        depth: 1
+        ref_id: a7
+        name: "A.7 Physical controls"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a7.4
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a7
+        ref_id: a7.4
+        name: "A.7.4 Physical security monitoring"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8
+        assessable: false
+        depth: 1
+        ref_id: a8
+        name: "A.8 Technological controls"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8.1
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8
+        ref_id: a8.1
+        name: "A.8.1 User endpoint devices"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8.16
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8
+        ref_id: a8.16
+        name: "A.8.16 Monitoring activities"
+        content_status: title-only
+
+      - urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8.28
+        assessable: true
+        depth: 2
+        parent_urn: urn:ua-cyber-tool:risk:req_node:iso27001-2022-annex-a:a8
+        ref_id: a8.28
+        name: "A.8.28 Secure coding"
+        content_status: title-only
